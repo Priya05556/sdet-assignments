@@ -1,0 +1,17 @@
+[tool.pytest.ini_options]
+markers = [
+    "happy_path: marks tests as happy path validation tests",
+    "validation: marks tests as input validation tests",
+    "insufficient_balance: marks tests as insufficient balance constraint tests",
+    "idempotency: marks tests as idempotency and duplicate handling tests",
+    "reliability: marks tests as reliability and concurrency tests",
+    "audit: marks tests as audit trail and cross-component validation tests"
+]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.black]
+line-length = 88
